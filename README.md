@@ -70,10 +70,6 @@ Recherche
 Modification
 Favoris
 Statistiques
-🔧 Installation
-Cloner le dépôt :
-git clone https://github.com/votre-compte/BibliothequeManager.git
-Ouvrir le projet avec Android Studio.
 
 Exécuter l'application sur un émulateur Android ou un appareil physique.
 
