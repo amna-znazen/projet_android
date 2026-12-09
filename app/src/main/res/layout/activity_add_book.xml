@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/img"
+        android:padding="20dp">
+
+        <EditText
+            android:id="@+id/titre"
+            android:layout_width="match_parent"
+            android:layout_height="67dp"
+            android:hint="Titre"
+            android:textColor="#D32F2F"
+            android:textColorHint="#D32F2F"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/auteur"
+            android:layout_width="match_parent"
+            android:layout_height="68dp"
+            android:layout_marginTop="10dp"
+            android:hint="Auteur"
+            android:textColor="#D32F2F"
+            android:textColorHint="#D32F2F"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/pages_total"
+            android:layout_width="match_parent"
+            android:layout_height="77dp"
+            android:layout_marginTop="10dp"
+            android:hint="Nombre de pages"
+            android:inputType="number"
+            android:textColor="#D32F2F"
+            android:textColorHint="#D32F2F"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/checkFavori"
+            android:layout_width="268dp"
+            android:layout_height="83dp"
+            android:layout_marginTop="15dp"
+            android:text="❤️ Livre Favori"
+            android:textColor="#D32F2F"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/ajouter"
+            android:layout_width="match_parent"
+            android:layout_height="73dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#5D4037"
+            android:textColor="#FFFFFF"
+            android:text="Ajouter Livre"
+             />
+
+        <Button
+            android:id="@+id/btnRetour"
+            android:layout_width="match_parent"
+            android:layout_height="67dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#5D4037"
+            android:textColor="#FFFFFF"
+            android:text="Retour au Menu"
+            />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:background="@drawable/img"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bibliothèque Manager"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#4E342E"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView
+            android:id="@+id/tvTrophee"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp"
+            android:background="#DDFFFFFF"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Aucun trophée"
+            android:textColor="#BF360C"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvStats"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="15dp"
+            android:background="#DDFFFFFF"
+            android:gravity="center"
+            android:padding="12dp"
+            android:textColor="#3E2723"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <Switch
+            android:id="@+id/switchTheme"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mode Sombre"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnAjouter"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:layout_marginBottom="10dp"
+            android:text="Ajouter Livre"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#8D6E63"/>
+
+        <Button
+            android:id="@+id/btnAfficher"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:layout_marginBottom="10dp"
+            android:text="Afficher Livres"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6D4C41"/>
+
+        <Button
+            android:id="@+id/btnRecherche"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:layout_marginBottom="10dp"
+            android:text="Rechercher Livre"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#A1887F"/>
+
+        <Button
+            android:id="@+id/btnSupprimer"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:layout_marginBottom="10dp"
+            android:text="Supprimer Livre"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#BF360C"/>
+
+        <Button
+            android:id="@+id/btnModifier"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:layout_marginBottom="10dp"
+            android:text="Modifier Livre"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#5D4037"/>
+
+        <Button
+            android:id="@+id/btnFavoris"
+            android:layout_width="250dp"
+            android:layout_height="60dp"
+            android:text="Mes Favoris"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#C62828"/>
+
+    </LinearLayout>
+
+</ScrollView>
